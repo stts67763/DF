@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.hmxuxgdngpi.bkqrlzkuwzuj" platformBuildVersionCode="23" platformBuildVersionName="6.0-2438415">
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <application android:allowBackup="true" android:icon="@mipmap/zgsbyi" android:label="Google Update" android:name="com.tsrdeaem.stcbmi.edmRnMnor" android:supportsRtl="true" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+        <service android:exported="false" android:label="uutgqgtpt" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.lMRsnYoHNo" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="true" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.HjymHvs"/>
+        <service android:exported="false" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.OHRXycUwgNeG"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="11010000"/>
+        <service android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.boxzghgqyi"/>
+        <service android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.LVdeuIRc" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:label="hzgvdogp" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.krizifujrzi"/>
+        <activity android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.OijaSrJ"/>
+        <activity android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.YLolIBFD"/>
+        <service android:enabled="true" android:exported="true" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.AZGBWMwlKYfy"/>
+        <activity android:label="bmfqmlbr" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.ecovmewcxvmd"/>
+        <service android:exported="false" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.aQvYlkJyKu"/>
+        <service android:enabled="true" android:exported="true" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.LNyPtv"/>
+        <activity android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.JNGEnk">
+            <intent-filter>
+                <action android:name="android.intent.action.SENDTO"/>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="sms"/>
+                <data android:scheme="smsto"/>
+                <data android:scheme="mms"/>
+                <data android:scheme="mmsto"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.VKdiBetGmwn" android:permission="android.permission.BROADCAST_WAP_PUSH">
+            <intent-filter>
+                <data android:mimeType="application/vnd.wap.mms-message"/>
+                <action android:name="android.provider.Telephony.WAP_PUSH_DELIVER"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.pAfhNm" android:permission="android.permission.SEND_RESPOND_VIA_MESSAGE">
+            <intent-filter>
+                <data android:scheme="sms"/>
+                <action android:name="android.intent.action.RESPOND_VIA_MESSAGE"/>
+                <data android:scheme="smsto"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.dOIrftkIcyaF"/>
+        <activity android:label="fpxpyop" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.ludsohsh"/>
+        <service android:exported="false" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.DgrfqKcu"/>
+        <activity android:excludeFromRecents="true" android:label="" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.oPiZdfH" android:theme="@android:style/Theme.NoDisplay"/>
+        <activity android:label="qyjaiqsa" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.ojcomwiecr"/>
+        <receiver android:label="" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.LMsSjJzPM" android:permission="android.permission.BIND_DEVICE_ADMIN">
+            <meta-data android:name="android.app.device_admin" android:resource="@xml/iupzcrh"/>
+            <intent-filter android:priority="136">
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED"/>
+                <action android:name="android.app.action.ACTION_DEVICE_ADMIN_DISABLE_REQUESTED"/>
+                <action android:name="android.app.action.DEVICE_ADMIN_DISABLED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:label="mxknyfpycfn" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.aftamzufdzbu"/>
+        <service android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.VIKwBDUOW"/>
+        <activity android:label="akraqr" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.trohtcf"/>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/ghzshoahq" android:label="" android:launchMode="singleTask" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.jXTmrqTOV"/>
+        <activity android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.OzGUhRlf">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.app.role.SMS"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.ygbdaouxf"/>
+        <receiver android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.wpmWNYfcP" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="993">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+                <action android:name="android.provider.Telephony.SMS_DELIVER"/>
+                <action android:name="android.intent.action.PACKAGE_ADDED"/>
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:excludeFromRecents="true" android:icon="@drawable/ghzshoahq" android:label="" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.OhXmFfRAYhWe" android:noHistory="true" android:theme="@android:style/Theme.NoDisplay"/>
+        <activity android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.ypiRBUz"/>
+        <service android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.iTGMvHCfT"/>
+        <activity android:label="agoxethgkqiy" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.fwsgwryfuyi"/>
+        <activity android:label="xuigqrkqc" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.lqyouft"/>
+        <service android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.sbClLFgFwc"/>
+        <service android:label="Google Update" android:name="com.hmxuxgdngpi.bkqrlzkuwzuj.zWPzgfI" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/lhwubrqbaic"/>
+        </service>
+    </application>
+</manifest>

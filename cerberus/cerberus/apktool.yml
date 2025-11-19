@@ -1,0 +1,24 @@
+version: 2.12.1
+apkFileName: a52d2105d680d029f9cc5c9c77f639e47ae520e41ce7294bbad77b8f2931796a.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 20
+  targetSdkVersion: 27
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 1
+  versionName: 1.0
+doNotCompress:
+- ogg
+- tracks/aegdkquiz
+- tracks/ajdkcalpksui
+- tracks/lablrhxeqce
+- tracks/nwudhfpeoqil
+- tracks/online.m3u
+- tracks/psycdewh
+- tracks/pvqtzhua
+- tracks/tmamopukqxah
+- tracks/zhigeimjz
